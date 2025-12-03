@@ -1,0 +1,9 @@
+free_thresh: 0.25
+image: lab_in_real.pgm
+negate: 0
+occupied_thresh: 0.65
+origin:
+- -9.83379164228376
+- -5.534148259075436
+- 0
+resolution: 0.010718349511202431

@@ -1,0 +1,10 @@
+free_thresh: 0.25
+image: newMap.pgm
+negate: 0
+occupied_thresh: 0.65
+update_map: true
+origin:
+- -2.9418161502557947
+- -2.5736777544884264
+- 0
+resolution: 0.0069980108537170075

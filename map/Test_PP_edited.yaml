@@ -1,0 +1,9 @@
+free_thresh: 0.25
+image: Test_PP_edited.pgm
+negate: 0
+occupied_thresh: 0.65
+origin:
+- -5.080970529444272
+- -7.007506436742268
+- 0
+resolution: 0.018212120900736612

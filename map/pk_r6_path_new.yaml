@@ -1,0 +1,7 @@
+image: pk_r6_path_new.pgm
+resolution: 0.050000
+origin: [-38.800000, -83.600000, 0.000000]
+negate: 0
+occupied_thresh: 0.65
+free_thresh: 0.196
+

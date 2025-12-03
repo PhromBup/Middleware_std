@@ -1,0 +1,13 @@
+{
+    "logger": {
+
+      "path": "/home/softwarepk/ros2_ws/src/middleware/middleware/access.log",
+      "filename": "access.log",
+      "level": "INFO",
+      "rotation": "20 days",
+      "retention": "1 months",
+      "format": "<level>{level: <8}</level> <green>{time:YYYY-MM-DD HH:mm:ss.SSS}</green> request id: {extra[request_id]} - <cyan>{name}</cyan>:<cyan>{function}</cyan> - <level>{message}</level>"
+  
+    }
+  }
+

@@ -1,0 +1,9 @@
+free_thresh: 0.25
+image: Gs_test2.pgm
+negate: 0
+occupied_thresh: 0.65
+origin:
+- -5.518345088617254
+- -20.989510828945086
+- 0
+resolution: 0.049093272562427015

@@ -1,0 +1,9 @@
+free_thresh: 0.25
+image: test_lab_in.pgm
+negate: 0
+occupied_thresh: 0.65
+origin:
+- -9.027604094421488
+- -9.316862534158416
+- 0
+resolution: 0.021704086590119825

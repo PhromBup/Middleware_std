@@ -1,0 +1,9 @@
+free_thresh: 0.25
+image: T1.pgm
+negate: 0
+occupied_thresh: 0.65
+origin:
+- -2.947436823341097
+- -2.587095066156391
+- 0
+resolution: 0.006998641276749115

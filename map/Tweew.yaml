@@ -1,0 +1,9 @@
+free_thresh: 0.25
+image: Tweew.pgm
+negate: 0
+occupied_thresh: 0.65
+origin:
+- -2.958126286829297
+- -2.570422513214952
+- 0
+resolution: 0.007823988015332529

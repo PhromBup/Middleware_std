@@ -1,0 +1,9 @@
+free_thresh: 0.25
+image: Test_soft_edited.pgm
+negate: 0
+occupied_thresh: 0.65
+origin:
+- -12.375306157156302
+- -6.960955047877775
+- 0
+resolution: 0.02012851299782078
